@@ -99,7 +99,7 @@ Quick tests, which need no models:
 
 The idea that a refusal can reveal a secret is old: database research described it in [1983](https://doi.org/10.1145/319830.319833) and [2005](https://doi.org/10.1145/1065167.1065183). A [survey of 118 RAG defences](https://arxiv.org/abs/2610.30193) gives a wider picture.
 
-## Data and licences
+## Data and licences:
 
 The code is under the [MIT licence](LICENSE). The data and models keep their own:
 

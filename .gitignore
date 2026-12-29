@@ -1,9 +1,9 @@
 # Python
 .venv/
-venv/
 __pycache__/
-*.py[cod]
+*.egg-info/
 .pytest_cache/
+.ruff_cache/
 
 # Passwords and keys
 .env
@@ -11,21 +11,21 @@ __pycache__/
 secrets.toml
 
 # The app's accounts, uploads, log and search index
-secure-rag/data/
+storage/
 
-# Benchmark text that its maintainers ask not to publish again. build_data.py downloads it
-real_data_test/data/flores.json
+# Large files that the scripts in experiments/ create again
+downloads/
+raw_scores/
+demo_uploads/
 
-# Raw scores. The scripts compute them again
-real_data_test/results/*.npz
-real_data_test/results/texts_*.json
-real_data_test/results/fingerprint_*.json
-real_data_test/results/guess_*.json
-real_data_test/results/long_*.json
-second_test/work/
+# Texts that may not be published again. The scripts in experiments/ download them
+data/flores/
+data/news/
 
-# Private documents
+# Private documents and paper drafts
 *.pdf
+!results/figures/*.pdf
+paper/
 
 # macOS and editors
 .DS_Store

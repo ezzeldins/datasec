@@ -1,0 +1,38 @@
+{
+ "stored documents": 671,
+ "loading the models": 3.8,
+ "adding a document": {
+  "median": 0.077,
+  "10th percentile": 0.039,
+  "90th percentile": 0.218
+ },
+ "looking back at older files": {
+  "median": 2.775,
+  "10th percentile": 2.525,
+  "90th percentile": 3.171
+ },
+ "short English file": {
+  "median": 0.51,
+  "10th percentile": 0.496,
+  "90th percentile": 0.525
+ },
+ "short Arabic file": {
+  "median": 0.646,
+  "10th percentile": 0.596,
+  "90th percentile": 0.713
+ },
+ "complete document": {
+  "median": 1.434,
+  "10th percentile": 0.909,
+  "90th percentile": 3.279
+ },
+ "pieces in a complete document": {
+  "median": 8.0,
+  "10th percentile": 4.0,
+  "90th percentile": 21.2
+ },
+ "gigabytes": {
+  "program": 1.51,
+  "models on the GPU": 2.2
+ }
+}

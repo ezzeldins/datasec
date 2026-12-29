@@ -1,0 +1,67 @@
+{
+ "longer hiding list": {
+  "accuracy": 0.8402546282059167,
+  "caught": 0.8147887323943662,
+  "wrongly_held": 0.13427947598253273,
+  "accuracy_range": [
+   0.8131337271188613,
+   0.8659732556797182
+  ],
+  "caught_range": [
+   0.7572217725617159,
+   0.8658367693110647
+  ],
+  "wrongly_held_range": [
+   0.11519688770755677,
+   0.15382796518645575
+  ],
+  "missed": 0.18521126760563378,
+  "auroc": 0.9216175144022797,
+  "uploads": 884,
+  "precision": {
+   "50% leaks": 0.8585144093993221,
+   "10% leaks": 0.40270207831133037,
+   "1% leaks": 0.057751796726439854
+  },
+  "splits": 0.011358422716631867,
+  "change": {
+   "points": 0.0007042253521126751,
+   "range": [
+    -0.00046021455223872184,
+    0.002129187149370831
+   ]
+  }
+ },
+ "held uploads": {
+  "leaks": {
+   "as they are": 0.795,
+   "text only in the file name": 0.64,
+   "with the document's title as file name": 0.85,
+   "cut into two files": 0.885
+  },
+  "harmless files": {
+   "as they are": 0.18,
+   "text only in the file name": 0.11,
+   "with the document's title as file name": 0.28,
+   "cut into two files": 0.415
+  }
+ },
+ "sent back when the original arrives": {
+  "leaks": {
+   "yes": 40,
+   "of": 60
+  },
+  "harmless": {
+   "yes": 1,
+   "of": 60
+  },
+  "released": {
+   "yes": 9,
+   "of": 245
+  }
+ },
+ "real documents that the injection scanner holds": {
+  "yes": 0,
+  "of": 5783
+ }
+}

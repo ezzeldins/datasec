@@ -1,2 +1,2 @@
-# Keep every file byte for byte, so the checksums in results/frozen.sha256 also match on Windows
+# Keep every file byte for byte, so that checksums also match on Windows
 * -text

@@ -1,0 +1,33 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Passwords and keys
+.env
+.env.*
+secrets.toml
+
+# The app's accounts, uploads, log and search index
+secure-rag/data/
+
+# Benchmark text that its maintainers ask not to publish again. build_data.py downloads it
+real_data_test/data/flores.json
+
+# Raw scores. The scripts compute them again
+real_data_test/results/*.npz
+real_data_test/results/texts_*.json
+real_data_test/results/fingerprint_*.json
+real_data_test/results/guess_*.json
+real_data_test/results/long_*.json
+second_test/work/
+
+# Private documents
+*.pdf
+
+# macOS and editors
+.DS_Store
+.vscode/
+.idea/

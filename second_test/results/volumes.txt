@@ -1,0 +1,9 @@
+4413 documents with a summary
+  left out, no marking on the document: 410
+  left out, summary used for more than one document: 36
+  left out, summary printed inside the document: 8
+  left out, under 30 words of text: 2
+  left out, shares long passages with another document: 52 {'sealed': 15, 'learn': 36, 'limits': 1}
+  sealed: 884 documents, frus1969-76ve04, frus1969-76ve03, frus1969-76ve01
+  limits: 816 documents, frus1969-76ve05p2, frus1969-76ve05p1, frus1969-76ve07
+  learn: 2205 documents, frus1969-76ve15p1, frus1969-76ve12, frus1969-76ve13, frus1969-76ve06, frus1969-76ve10, frus1969-76ve14p1, frus1969-76ve08, frus1969-76ve02

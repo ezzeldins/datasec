@@ -1,0 +1,14 @@
+{
+ "frus_commit": "b8a83a80aadb8677e1d8fec7db2e3494c6a29a0c",
+ "flores": "https://dl.fbaipublicfiles.com/nllb/flores200_dataset.tar.gz",
+ "sha256": {
+  "frus1969-76ve11p1.xml": "e859b486b8f97098bfc25ff3c9aa244f2742449e26ff8dcd02a125e3dd75f957",
+  "frus1969-76ve11p2.xml": "0bed7d7b309e04e2ece4bce12b8560b5c6c7a83b3d7effa159b7ffad3c85d40d",
+  "frus1969-76ve09p1.xml": "6f88c7c3078d374797db1cbf2ec2999e92c489170d4ce5df0cdcc5c22a612df8",
+  "frus1969-76ve09p2.xml": "10f2d58085070ee153913aff9814c37cef8df4a1aa00dc85578e3620c60f147e",
+  "frus1969-76ve14p2.xml": "e8d0913fb4107161b5f0e99525c536538e706614f1f8a6e658c195ab94b1fc9b",
+  "frus1969-76ve15p2Ed2.xml": "6b21bcd43d2d239ee1045fcaee517b860d31a7ed3378b391d2183378b522cb13",
+  "frus1969-76ve16.xml": "4ca6f741f14b454d430df54c9c75214a1935748becf1c6bef252478e88ef7ed9",
+  "flores200.tar.gz": "b8b0b76783024b85797e5cc75064eb83fc5288b41e9654dabc7be6ae944011f6"
+ }
+}

@@ -11,6 +11,7 @@ from database import users
 from ingestion import provenance
 from service import NOTHING, RECEIVED
 
+# Needed global variables
 KINDS = ("english", "jobs_english", "egyptian_in_english", "whole_documents")
 APP = str(Path(__file__).resolve().parents[1] / "app.py")
 

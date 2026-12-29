@@ -10,7 +10,7 @@ This repository has:
 
 **What is new, to our knowledge:** the check can't see numbers or dates. If it could, someone could upload guesses ("the offer was 35 million", "36 million") and learn the secret from which file is held.
 
-## Results
+### Results
 
 Both tests used documents that the check had never seen. "Right decisions" is the average of two shares: leaks held, and harmless files accepted. Guessing gives 50%, and the bar we set in advance was 80%.
 

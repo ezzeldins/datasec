@@ -5,7 +5,7 @@ A document chatbot (RAG) can refuse to show a confidential file to the wrong per
 This repository has:
 
 - **an upload check** that compares each new file with the documents its readers may not see, and holds likely leaks for a person to review
-- **two sealed tests** of that check on real declassified government documents
+- **two sealed tests** of that check on real declassified government documents.
 - **a small chatbot** that uses it and runs on one laptop
 
 **What is new, to our knowledge:** the check can't see numbers or dates. If it could, someone could upload guesses ("the offer was 35 million", "36 million") and learn the secret from which file is held.

@@ -1,4 +1,4 @@
-# Secure RAG: catching reworded leaks before a document chatbot learns them
+# Secure RAG: catching reworded leaks before a document chatbot learns
 
 A document chatbot (RAG) can refuse to show a confidential file to the wrong person. But anyone who may read that file can reword or translate it and upload it again "for everyone". The copy has a low label and shares few sentences with the original, so ordinary access control lets it in.
 

@@ -24,7 +24,6 @@ data/news/
 
 # Private documents and paper drafts
 *.pdf
-!results/figures/*.pdf
 paper/
 
 # macOS and editors
